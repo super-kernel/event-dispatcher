@@ -125,7 +125,7 @@ It prints `Welcome mail sent to ada@example.com`.
 
 ## Documentation
 
-The developer documentation describes declaring listeners, matching several events, stopping propagation, the listener provider, and the error messages: [SuperKernel Event Dispatcher](https://github.com/super-kernel/.github/blob/main/docs/components/event-dispatcher.md).
+The developer documentation describes declaring listeners, matching several events, stopping propagation, the listener provider, and the error messages: [SuperKernel Event Dispatcher](https://github.com/super-kernel/.github/blob/main/docs/en/components/event-dispatcher.md).
 
 ## License
 
