@@ -125,7 +125,7 @@ php bin/register.php
 
 ## 文档
 
-开发者文档介绍了如何声明监听器、匹配多个事件、停止传播、监听器提供者以及错误消息：[SuperKernel Event Dispatcher](https://github.com/super-kernel/.github/blob/main/docs/components/event-dispatcher.zh-CN.md)。
+开发者文档介绍了如何声明监听器、匹配多个事件、停止传播、监听器提供者以及错误消息：[SuperKernel Event Dispatcher](https://github.com/super-kernel/.github/blob/main/docs/zh-CN/components/event-dispatcher.md)。
 
 ## 许可证
 
