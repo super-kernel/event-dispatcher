@@ -19,6 +19,14 @@ use function is_a;
 use function is_string;
 use function sprintf;
 
+/**
+ * Lists the #[Listener] classes whose events match an event, ordered by priority.
+ *
+ * Its constructor resolves and validates every listener through the container, so one invalid listener in any
+ * package makes the provider, and with it every event dispatch, fail; `skernel build` fails on it.
+ *
+ * @internal
+ */
 final class ListenerProvider implements ListenerProviderInterface
 {
     private const string INVALID_EVENTS_MESSAGE
@@ -36,6 +44,8 @@ final class ListenerProvider implements ListenerProviderInterface
     private array $resolvedListeners = [];
 
     /**
+     * Creates every listener now, with its dependencies, and validates the events it declares.
+     *
      * @param class-string ...$listenerClasses Priority-ordered listener identifiers
      *
      * @throws NotFoundExceptionInterface  when a listener identifier is not registered in the container
