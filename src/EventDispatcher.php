@@ -9,6 +9,10 @@ use Psr\EventDispatcher\ListenerProviderInterface;
 use Psr\EventDispatcher\StoppableEventInterface;
 use SuperKernel\Attribute\Provider;
 
+/**
+ * The PSR-14 event dispatcher: calls the listeners of an event synchronously in priority order and stops when a
+ * stoppable event reports that propagation stopped.
+ */
 #[Provider(EventDispatcherInterface::class)]
 final readonly class EventDispatcher implements EventDispatcherInterface
 {

@@ -16,6 +16,13 @@ use SuperKernel\EventDispatcher\ListenerProvider;
 
 use function usort;
 
+/**
+ * Creates the listener provider from the classes declared with #[Listener].
+ *
+ * DI discovers it through #[FactoryProvider].
+ *
+ * @internal
+ */
 #[FactoryProvider(ListenerProviderInterface::class)]
 final readonly class ListenerProviderProvider
 {
