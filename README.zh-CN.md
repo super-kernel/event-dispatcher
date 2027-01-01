@@ -102,7 +102,7 @@ $events->dispatch(new UserRegistered('ada@example.com'));
 
 ```bash
 skernel build
-php bin/register.php
+skernel php bin/register.php
 ```
 
 它会打印 `Welcome mail sent to ada@example.com`。

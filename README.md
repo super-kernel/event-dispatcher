@@ -102,7 +102,7 @@ Build the project and run the script:
 
 ```bash
 skernel build
-php bin/register.php
+skernel php bin/register.php
 ```
 
 It prints `Welcome mail sent to ada@example.com`.
